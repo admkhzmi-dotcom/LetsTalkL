@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Let’s Talk</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="bg"></div>
+
+  <main class="card">
+    <div class="badge">A small note</div>
+    <h1 id="title">Loading…</h1>
+
+    <p id="message" class="message">Please wait.</p>
+
+    <div class="consent">
+      <span class="dot"></span>
+      <span>This page records an anonymous “opened” event and an optional “I read this” confirmation.</span>
+    </div>
+
+    <div class="actions">
+      <button id="btnConfirm" class="primary">I read this</button>
+      <button id="btnReply" class="ghost" type="button">Reply ideas</button>
+    </div>
+
+    <div id="replyBox" class="replyBox hidden">
+      <p>Quick reply ideas:</p>
+      <ul>
+        <li>“I saw it. I need a bit of time.”</li>
+        <li>“Okay, let’s talk later.”</li>
+        <li>“I’m upset because…”</li>
+      </ul>
+    </div>
+
+    <p id="status" class="status"></p>
+  </main>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

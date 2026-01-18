@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LetsTalkL- Admin</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="bg"></div>
+
+  <main class="card wide">
+    <div class="rowTop">
+      <h1>Admin Dashboard</h1>
+      <button id="btnLogout" class="ghost hidden" type="button">Logout</button>
+    </div>
+
+    <section id="loginBox">
+      <p class="muted">Login (Email/Password) to create & view links.</p>
+      <div class="grid2">
+        <input id="email" type="email" placeholder="Email" />
+        <input id="password" type="password" placeholder="Password" />
+      </div>
+      <button id="btnLogin" class="primary" type="button">Login</button>
+      <p id="loginStatus" class="status"></p>
+    </section>
+
+    <section id="panel" class="hidden">
+      <div class="panel">
+        <h2>Create a new link</h2>
+        <div class="grid2">
+          <input id="newTitle" type="text" placeholder="Title (e.g., 'Hey you')" />
+          <input id="newName" type="text" placeholder="Her name (optional)" />
+        </div>
+        <textarea id="newMsg" rows="4" placeholder="Write your message here…"></textarea>
+
+        <button id="btnCreate" class="primary" type="button">Create Link</button>
+        <p id="createStatus" class="status"></p>
+
+        <div id="shareBox" class="shareBox hidden">
+          <div class="shareRow">
+            <input id="shareLink" readonly />
+            <button id="btnCopy" class="ghost" type="button">Copy</button>
+          </div>
+          <p class="muted">Send this link. Opens + confirmations will appear below.</p>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>Track a link</h2>
+        <div class="grid2">
+          <input id="trackId" type="text" placeholder="Paste linkId (or create one above)" />
+          <button id="btnTrack" class="primary" type="button">Track</button>
+        </div>
+
+        <div id="stats" class="stats hidden">
+          <div class="stat">
+            <div class="statNum" id="openCount">0</div>
+            <div class="statLabel">Opened</div>
+          </div>
+          <div class="stat">
+            <div class="statNum" id="confirmCount">0</div>
+            <div class="statLabel">Confirmed</div>
+          </div>
+        </div>
+
+        <div id="events" class="events hidden">
+          <h3>Recent events</h3>
+          <ul id="eventList"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="./admin.js"></script>
+</body>
+</html>
